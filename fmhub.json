@@ -1,0 +1,17 @@
+{
+  "what": "A gothic drum and bass machine. Six kits, a hit on every key: crypt, jazz, rock, medieval siege. Ten basses. Seven Rites raise a beat for you, then twist or bury it. PUMP: the kick pushes the bass down. 64 patterns, songs. Sister to GRAVEDRIFT, from GHOULBOX by Jason Persinger, on Felucca.",
+  "displayname": "Esoteric Beats",
+  "author": "Nola Drift",
+  "kinds": [
+    "drums",
+    "groove"
+  ],
+  "devices": [
+    "m-vave-fm-1"
+  ],
+  "play": "https://sammibabe666.github.io/esotericbeats-a-gravedrift-machine/webapp/emu/",
+  "editor": "https://sammibabe666.github.io/esotericbeats-a-gravedrift-machine/webapp/editor/",
+  "image": "docs/card.png",
+  "color": "#E4424A",
+  "sounds": "CC0: the drums and basses, from Versilian Studios VSCO-2 CE and VCSL. own: in the source only, Nola Drift's recordings for GRAVEDRIFT (Scale Piano, Music Box, voices)"
+}

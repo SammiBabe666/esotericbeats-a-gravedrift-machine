@@ -1,0 +1,162 @@
+[
+ {
+  "set": "THELONGBOW",
+  "preset": "THE LONG BOW",
+  "kind": "sus",
+  "zones": [
+   {
+    "file": "the-long-bow.wav",
+    "root": 33.0,
+    "low": 0,
+    "loop": [
+     4796,
+     17812
+    ]
+   }
+  ],
+  "env": [
+   0,
+   127,
+   127,
+   30
+  ]
+ },
+ {
+  "set": "SMOKEUPRIGHT",
+  "preset": "SMOKE UPRIGHT",
+  "kind": "oneshot",
+  "zones": [
+   {
+    "file": "smoke-upright.wav",
+    "root": 33.0,
+    "low": 0
+   }
+  ],
+  "env": [
+   0,
+   127,
+   127,
+   62
+  ]
+ },
+ {
+  "set": "SHIVER",
+  "preset": "SHIVER",
+  "kind": "sus",
+  "zones": [
+   {
+    "file": "shiver.wav",
+    "root": 33.0,
+    "low": 0,
+    "loop": [
+     6581,
+     19042
+    ]
+   }
+  ],
+  "env": [
+   0,
+   127,
+   127,
+   30
+  ]
+ },
+ {
+  "set": "DEADPIANO",
+  "preset": "DEAD PIANO",
+  "kind": "oneshot",
+  "zones": [
+   {
+    "file": "dead-piano.wav",
+    "root": 33.0,
+    "low": 0
+   }
+  ],
+  "env": [
+   0,
+   127,
+   127,
+   62
+  ]
+ },
+ {
+  "set": "THORN",
+  "preset": "THORN",
+  "kind": "oneshot",
+  "zones": [
+   {
+    "file": "thorn.wav",
+    "root": 33.0,
+    "low": 0
+   }
+  ],
+  "env": [
+   0,
+   127,
+   127,
+   62
+  ]
+ },
+ {
+  "set": "GRAVEBRASS",
+  "preset": "GRAVE BRASS",
+  "kind": "sus",
+  "zones": [
+   {
+    "file": "grave-brass.wav",
+    "root": 33.0,
+    "low": 0,
+    "loop": [
+     4544,
+     13361
+    ]
+   }
+  ],
+  "env": [
+   0,
+   127,
+   127,
+   30
+  ]
+ },
+ {
+  "set": "EARTHTHROAT",
+  "preset": "EARTH THROAT",
+  "kind": "sus",
+  "zones": [
+   {
+    "file": "earth-throat.wav",
+    "root": 33.0,
+    "low": 0,
+    "loop": [
+     6168,
+     19587
+    ]
+   }
+  ],
+  "env": [
+   0,
+   127,
+   127,
+   30
+  ]
+ },
+ {
+  "set": "KETTLE",
+  "preset": "KETTLE",
+  "kind": "oneshot",
+  "zones": [
+   {
+    "file": "kettle.wav",
+    "root": 32.84,
+    "low": 0
+   }
+  ],
+  "env": [
+   0,
+   127,
+   127,
+   62
+  ]
+ }
+]
