@@ -13,5 +13,6 @@
   "editor": "https://sammibabe666.github.io/esotericbeats-a-gravedrift-machine/webapp/editor/",
   "image": "docs/card.png",
   "color": "#E4424A",
-  "sounds": "CC0: the drums and basses, from Versilian Studios VSCO-2 CE and VCSL. own: in the source only, Nola Drift's recordings for GRAVEDRIFT (Scale Piano, Music Box, voices)"
+  "sounds": "CC0: the drums and basses, from Versilian Studios VSCO-2 CE and VCSL. own: in the source only, Nola Drift's recordings for GRAVEDRIFT (Scale Piano, Music Box, voices)",
+  "verify": "hub-bb80a3ce"
 }
